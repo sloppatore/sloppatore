@@ -1,15 +1,10 @@
 <p align="center">
-  <img src="assets/banner.png" alt="sloppatore — Developer · AI · Tools" width="100%" />
+  <img src="assets/banner.png" alt="sloppatore · Developer, AI, Tools" width="720">
 </p>
 
-<br />
-
-### Hey, I'm sloppatore.
-
-Exploring ideas, writing code, and learning along the way.
-
-Small projects. Simple ideas. Always learning.
-
----
-
-<sub>Built with curiosity. Kept simple.</sub>
+<p align="center">
+  Windows utilities and native interfaces.
+  <br>
+  <a href="https://github.com/sloppatore/slopcleaner">SlopCleaner</a> ·
+  <a href="https://github.com/sloppatore/clean-login">Clean Login</a>
+</p>
